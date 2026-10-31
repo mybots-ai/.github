@@ -18,4 +18,4 @@ The robots are not ready yet. The ideas are.
 
 For research, collaboration, or contributions: **[hello@mybotsinc.com](mailto:hello@mybotsinc.com)**
 
-San Francisco · [LinkedIn](https://www.linkedin.com/company/mybots-inc)
+Los Angeles · [LinkedIn](https://www.linkedin.com/company/mybots-inc)
